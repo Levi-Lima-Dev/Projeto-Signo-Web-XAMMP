@@ -1,0 +1,8 @@
+body{min-height:100vh;background:radial-gradient(circle at top,#1b1b3a,#090912);color:#fff;overflow:hidden}
+.stars{position:fixed;inset:0;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:30px 30px;opacity:.15;animation:move 40s linear infinite}
+@keyframes move{from{transform:translateY(0)}to{transform:translateY(30px)}}
+.glass{background:rgba(255,255,255,.08)!important;backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.15);max-width:650px;margin:auto;border-radius:28px}
+.fade-in{animation:fade .9s ease}@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.glow{text-shadow:0 0 15px rgba(255,215,0,.7)}
+.btn-gold{background:linear-gradient(45deg,#d4af37,#ffd700);border:none;color:#111;font-weight:700}
+.form-control{background:rgba(255,255,255,.1);color:#fff;border:none}
